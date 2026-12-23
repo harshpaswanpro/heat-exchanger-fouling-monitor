@@ -1,0 +1,14 @@
+{
+  "readings": 2190,
+  "rf_error_pct_of_limit": 2.0,
+  "forecast_60_day": 143,
+  "true_day": 143,
+  "forecast_error_days": 0.6,
+  "drift_start": 300,
+  "drift_alarm_day": 310,
+  "drift_size_at_alarm_k": 0.6,
+  "best_interval_days": 140,
+  "best_cost_per_day": 663,
+  "yearly_cost_per_day": 942,
+  "saving_vs_yearly_usd": 102000.0
+}
